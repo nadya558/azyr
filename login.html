@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ажурр — вход</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+<main>
+<section class="auth" id="auth"><div class="in">
+<span class="lbl">вход</span>
+<h1>С ВОЗВРАЩЕНИЕМ</h1>
+<img class="ph" src="img/auth-model.png" alt="Фото модели для страницы входа">
+<div class="fm">
+<div class="tabs"><button type="button" class="on" data-t="log">Вход</button><button type="button" data-t="reg">Регистрация</button></div>
+<form class="lg">
+<p class="hint">Войди, чтобы видеть свои заказы, сохранённые образы и работы в конструкторе.</p>
+<input class="fld" type="email" placeholder="Почта" required aria-label="Почта">
+<input class="fld" type="password" placeholder="Пароль" required aria-label="Пароль">
+<div class="opt"><label><input type="checkbox">Запомнить меня</label><a href="#">Забыли пароль?</a></div>
+<button class="sbm" type="submit">Вход<i class="arr"></i></button>
+<div class="or">или</div>
+<div class="soc"><button type="button">Номер телефона</button><button type="button">ВК</button></div>
+<p class="alt">Нет аккаунта? <a href="#register" data-go="reg">Зарегистрироваться</a></p>
+</form>
+<form class="reg">
+<p class="hint">Зарегистрируйся, чтобы видеть свои заказы, сохранённые образы и работы в конструкторе.</p>
+<input class="fld" type="email" placeholder="Почта" required aria-label="Почта">
+<input class="fld" type="tel" placeholder="Номер телефона" aria-label="Номер телефона">
+<input class="fld" type="password" placeholder="Придумайте пароль" required aria-label="Придумайте пароль">
+<input class="fld" type="password" placeholder="Повторите пароль" required aria-label="Повторите пароль">
+<div class="opt"><label><input type="checkbox">Запомнить меня</label><a href="#">Забыли пароль?</a></div>
+<button class="sbm" type="submit">Зарегистрироваться<i class="arr"></i></button>
+<div class="or">Добавь сейчас</div>
+<div class="soc"><button type="button">Telegramm</button><button type="button">ВК</button></div>
+<p class="alt">Есть аккаунт? <a href="#" data-go="log">Войти</a></p>
+</form>
+</div>
+</div></section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
